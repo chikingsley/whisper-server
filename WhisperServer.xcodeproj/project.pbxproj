@@ -612,7 +612,7 @@
 			repositoryURL = "https://github.com/vapor/vapor.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 4.115.0;
+				minimumVersion = 4.119.0;
 			};
 		};
 		8D223B2C2E75EB4E00DF9D06 /* XCRemoteSwiftPackageReference "FluidAudio" */ = {
@@ -620,7 +620,7 @@
 			repositoryURL = "https://github.com/FluidInference/FluidAudio";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.5.1;
+				minimumVersion = 0.7.9;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
